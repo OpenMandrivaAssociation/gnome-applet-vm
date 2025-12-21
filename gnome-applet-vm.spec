@@ -12,6 +12,11 @@ Group:      Graphical desktop/GNOME
 URL:        https://people.redhat.com/kzak/gnome-applet-vm
 Source:     http://people.redhat.com/kzak/gnome-applet-vm/v0.2/%{name}-%{version}-%{beta}.tar.bz2
 Patch:      gnome-applet-vm-0.2.0-rc1-fix-format-errors.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  libvirt-devel
 BuildRequires:  gnome-panel-devel >= 2.5.91
 BuildRequires:  libglade2-devel
